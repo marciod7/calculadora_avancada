@@ -1,0 +1,2 @@
+# Dependências necessárias para rodar o Jupyter Notebook e o projeto
+jupyter
